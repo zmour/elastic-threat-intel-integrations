@@ -53,6 +53,22 @@ Intégrations retenues pour cette famille dans le [lot 3 (décision Go / No-Go)]
 | `ti_spur` | Spur | APPROVE (réserve) | Sentinel (Spur) |
 | `netcraft` | Netcraft | APPROVE (réserve) | Sentinel (NetcraftIntegrationGateway) |
 
+Lot 4 ([décision Go / No-Go détaillée](docs/lot4-go-no-go.md)) :
+
+| Package | Produit | Décision | Preuve de demande |
+|---|---|---|---|
+| `ti_cyble` | Cyble Vision | APPROVE | Discuss 2024 (pas d'intégration dans Kibana) ; Sentinel « Cyble Vision » ; Google SecOps CYBLE_ASM / CYBLE_BIP |
+| `ti_cyfirma` | CYFIRMA DeCYFIR | APPROVE | Sentinel : 6 solutions Cyfirma ; Google SecOps CYFIRMA_DECYFIR |
+| `ti_kela` | KELA (Monitor, Identity Guard) | APPROVE | Sentinel : KELAMonitor, KELAIdentityGuard, KELABrandControl |
+| `ti_prodaft_usta` | PRODAFT USTA | APPROVE | Sentinel : 3 solutions USTA (IOC, prise de compte, fraude carte) |
+| `ti_cognyte_luminar` | Cognyte Luminar | APPROVE | Sentinel : CognyteLuminar |
+| `whoisxml` | WhoisXML API | APPROVE | Sentinel : WhoisXML API (+ WhoisFreaks) |
+| `ipinfo` | IPinfo | APPROVE | Sentinel : IPinfo |
+| `ti_xposedornot` | XposedOrNot | APPROVE | Sentinel : XposedOrNot |
+| `ctm360` | CTM360 (CyberBlindspot, HackerView) | APPROVE | Sentinel : CTM360 |
+| `nordstellar` | NordStellar | APPROVE | Sentinel : NordStellar |
+| `thehive` | TheHive (StrangeBee) | APPROVE | Sentinel : TheHive |
+
 ## Autres familles
 
 - [elastic-identity-integrations](https://github.com/zmour/elastic-identity-integrations) : les sources d'identité, d'IAM et de PAM
