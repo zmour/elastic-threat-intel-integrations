@@ -2,4 +2,4 @@
   changes:
   - description: Initial release.
     type: enhancement
-    link: https://github.com/zmour/elastic-threat-intel-integrations
+    link: https://github.com/zmour/elastic-integrations/pull/2
