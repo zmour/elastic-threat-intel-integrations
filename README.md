@@ -32,6 +32,7 @@ Le workflow *test-package* (Actions → Run workflow) lance les tests `elastic-p
 | `haveibeenpwned` | Have I Been Pwned | Collect breached accounts of your domains and the breach catalog from Have I Been Pwned with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23163](https://github.com/elastic/integrations/pull/23163) |
 | `thinkst_canary` | Thinkst Canary | Collect incidents from Thinkst Canary honeypots and Canarytokens with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23162](https://github.com/elastic/integrations/pull/23162) |
 | `attackiq` | AttackIQ | Collect breach and attack simulation results from AttackIQ with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23178](https://github.com/elastic/integrations/pull/23178) |
+| `censys` | Censys Attack Surface Management | Collect risk events from Censys Attack Surface Management (ASM) with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | — (pas encore soumise) |
 
 ## À venir
 
@@ -40,7 +41,6 @@ Intégrations retenues pour cette famille dans le [lot 3 (décision Go / No-Go)]
 | Package | Produit | Décision | Preuve de demande |
 |---|---|---|---|
 | `cofense_intelligence` | Cofense Intelligence (ThreatHQ) | APPROVE | Demande Elastic Discuss (avr. 2026) ; Sentinel (CofenseIntelligence) |
-| `censys` | Censys ASM | APPROVE | Issue elastic #14089 ; Sentinel (Censys) ; parser Google SecOps |
 | `securityscorecard` | SecurityScorecard | APPROVE | Sentinel ; Splunkbase ; XSIAM ; Sumo Logic |
 | `hyas_protect` | HYAS Protect | APPROVE | Sentinel (HYAS Protect) |
 | `ti_vmray` | VMRay | APPROVE | Sentinel (VMRay) |
