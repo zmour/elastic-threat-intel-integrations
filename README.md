@@ -32,7 +32,7 @@ Le workflow *test-package* (Actions → Run workflow) lance les tests `elastic-p
 | `haveibeenpwned` | Have I Been Pwned | Collect breached accounts of your domains and the breach catalog from Have I Been Pwned with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23163](https://github.com/elastic/integrations/pull/23163) |
 | `thinkst_canary` | Thinkst Canary | Collect incidents from Thinkst Canary honeypots and Canarytokens with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23162](https://github.com/elastic/integrations/pull/23162) |
 | `attackiq` | AttackIQ | Collect breach and attack simulation results from AttackIQ with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23178](https://github.com/elastic/integrations/pull/23178) |
-| `censys` | Censys Attack Surface Management | Collect risk events from Censys Attack Surface Management (ASM) with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | — (pas encore soumise) |
+| `censys` | Censys Attack Surface Management | Collect risk events from Censys Attack Surface Management (ASM) with Elastic Agent. | `^8.19.0 \|\| ^9.1.0` | [#23344](https://github.com/elastic/integrations/pull/23344) |
 
 ## À venir
 
